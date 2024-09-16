@@ -66,6 +66,7 @@ Bij stories heb je niet genoeg grip op je taak, bij userstories wel.
 2. Planning Poker voor tijdsinschatting
 
 Planning poker is schatten hoe moeilijk een taak is en hoeveel tijd het in beslag neemt, je kan niet zien hoe moeilijk het is voor een teamgenoot, omdat je het niet aan elkaar laat zien. De kaarten worden omgedraaid en de schattingen worden vervolgens besproken. Door de cijfers te verbergen, kan cognitieve bias van verankering vermeden worden, waarbij het eerste hardop gesproken cijfer een precedent schept voor volgende schattingen,
+
 ? 0 (3 minuten) 1 2 3 5 8 13 21 (meer dan een dag) (Waardes)
 
 3. Prioriteren
