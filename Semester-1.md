@@ -72,9 +72,9 @@ Planning poker is schatten hoe moeilijk een taak is en hoeveel tijd het in besla
 
 MoSCoW
 
-Must haves: Dit MOET af op de deadline... als het niet af is dan is het project gefaald...
-Should haves: Dit zou eigenlijk best wel af moeten, het project is een beetje jammer als het niet af is..
-Could haves: Dit kan... Mits we tijd over hebben...
-Want to have but will not have this time round: Dit zijn goede ideën en nuttig om te noteren, maar we komen er nu niet aan toe.
+* Must haves: Dit MOET af op de deadline... als het niet af is dan is het project gefaald...
+* Should haves: Dit zou eigenlijk best wel af moeten, het project is een beetje jammer als het niet af is..
+* Could haves: Dit kan... Mits we tijd over hebben...
+* Want to have but will not have this time round: Dit zijn goede ideën en nuttig om te noteren, maar we komen er nu niet aan toe.
 
 
