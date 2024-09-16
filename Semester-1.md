@@ -26,3 +26,42 @@ Niveaumatrix.fdnd.nl Semester 3 niveau doornemen.
 We gaan elkaars werk bekijken om issues te schieten voor elkaar, en dit te fixen. Hierdoor wordt onze werk beter. 
 We moeten elkaars werk downloaden, als het niet werkt issues inschieten. We moeten code bekijken, en issues inschieten. Ontwerp bekijken en ook weer issues inschieten.
 We moeten ook hintjes geven m.g.v linkjes. 
+
+## Sprint 13 | Week 3
+
+1. Epic -> Stories -> Tasks
+Epic zijn een handige manier om werk te organiseren en een hiërarchie te creëren. Het idee is om werk op te splitsen in opleverbare stukken, zodat grotere projecten kunnen worden afgerond en klanten op regelmatige basis warde krijgen. Epics helpen teams werk op te splitsen terwijl ze naar een groter doel toewerken.
+
+Epics zijn dus grote stukken werk die kunnen worden opgesplitst in kleinere taken, die vervolgens in sprints kunnen worden voltooid. Dit helpt teams om gefocust te blijven en om regelmatig warde te leveren aan hun klanten.
+
+Voorbeelden van epic:
+Een nieuwe e-commerce website lanceren voor ...
+De website van ... verbeteren
+Een nieuwe website lanceren voor ...
+(In 1 zin uitleggen waar de project voor is)
+
+Je kan epics verdelen in stories -> (taken die ook nog verdeeld kunnen worden):
+
+Voorbeelden van stories:
+* Een nieuwe e-connerce website lanceren voor...
+Een winkelmandje toevoegen
+Betalingsmogelijkheden toevoegen
+Een klantenserviceportal toevoegen
+
+* Een bestaand website verbeteren voor
+De website sneller maken
+De website gebruiksvriendelijker maken
+De website toegeankelijker maken
+
+Voorbeelden van userstories:
+Een nieuwe e-commerce website lanceren (Epic)
+Een winkelmandje toevoegen (Storie)
+Als bezoeker, wil ik producten in mijn winkelmandje kunnen doen om overzicht te houden wat ik aanschaf. (Userstorie)
+Als bezoeker, wil ik producten kunnen verwijderen uit mijn winkelmandje als ik iets gevonden heb wat beter past bij wat ik nodig heb. (Userstorie)
+Als bezoeker, wil ik overzicht houden op het uit te geven bedrag zodat ik het gevoel heb in controle te zijn. (Userstorie)
+
+Bij stories heb je niet genoeg grip op je taak, bij userstories wel.
+
+
+2. Planning Poker voor tijdsinschatting
+3. Prioriteren
