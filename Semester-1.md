@@ -80,3 +80,14 @@ MoSCoW
 
 
 ## Sprint 14 | Week 1
+
+## Sprint 14 | Week 2
+Dieter Rams, geboren in 1932 een persoon die veel invloed heeft gehad met "Less. but better" aanpak in het landschap.
+
+1. Good design is innoative
+2. Good desgn makes a product useful
+3.good design ia aesthetic
+good design makes a product understandable
+good design is unobstrusive
+good design is honest
+good desi
